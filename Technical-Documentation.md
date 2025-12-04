@@ -36,7 +36,7 @@
 - **Location:** ECEF Cartesian coordinates for distance calculations
 - **Deployment:** Heroku
 ---
-# Technical Documentation - Setup & Deployment
+# Setup & Deployment
 
 ## Prerequisites
 
