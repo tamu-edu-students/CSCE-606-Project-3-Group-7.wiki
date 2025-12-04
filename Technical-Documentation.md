@@ -1,32 +1,6 @@
 # BLIMP: A Proximity Chat Application
 ### _A location-based chat application where Texas A&M University students can send and view messages within a 500-meter radius of their current location._
 ---
-## Features
-
-### 🔐 **User Authentication & Profiles**
-- TAMU Google OAuth 2.0 login
-- Anonymous display names (e.g., "Anonymous Reveille")
-- TAMU email domain restriction (@tamu.edu only)
-- Account deletion support
-
-### 📍 **Location-Based Messaging**
-- Messages tagged with location at send-time
-- 500-meter visibility radius (fixed)
-- Real-time distance calculations using ECEF coordinates
-- Automatic filtering of messages outside radius
-
-### 💬 **Chat Features**
-- Send text messages
-- View messages near your current location
-- See distance to each message
-- Messages ordered by proximity (closest first)
-
-### 👥 **Admin Tools**
-- Admin users can view all messages (bypass radius filter)
-- Content moderation capabilities
-
----
-
 ## Technology Stack
 
 - **Backend:** Ruby on Rails 8.0.3
