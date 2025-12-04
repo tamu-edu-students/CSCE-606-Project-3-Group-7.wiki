@@ -1,6 +1,5 @@
 # BLIMP: A Proximity Chat Application
-
-A location-based chat application where Texas A&M University students can send and view messages within a 500-meter radius of their current location.
+### _A location-based chat application where Texas A&M University students can send and view messages within a 500-meter radius of their current location._
 ---
 ## Features
 
