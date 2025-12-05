@@ -5,7 +5,7 @@
 **Team Size:** 4 members (distributed/async work)  
 **Sprint Length:** ~3 weeks total
 
-**Note:** Due to conflicting schedules and distributed team structure, Scrum events were conducted asynchronously via Slack and GitHub rather than formal meetings. Some brief coordination happened in-person after class.
+**Note:** Scrum events were conducted asynchronously via Slack and GitHub rather than formal meetings. As per the instructor, brief coordination happened in-person after class.
 
 ---
 
