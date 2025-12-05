@@ -1,7 +1,7 @@
 # BLIMP: A Proximity Chat Application
-### _A location-based chat application where Texas A&M University students can send and view messages within a 500-meter radius of their current location._
+_A location-based chat application where Texas A&M University students can send and view messages within a 500-meter radius of their current location._
 ---
-## Technology Stack
+### Technology Stack
 
 - **Backend:** Ruby on Rails 8.0.3
 - **Database:** SQLite3 (development), PostgreSQL (production)
@@ -26,13 +26,13 @@
 
 ## Part 1: Local Development Setup
 
-### 1. Clone Repository
+1. Clone Repository
 ```bash
 git clone https://github.com/tamu-edu-students/CSCE-606-Project-3-Group-7.git
 cd CSCE-606-Project-3-Group-7
 ```
 
-### 2. Install Dependencies
+2. Install Dependencies
 ```bash
 # Install Ruby gems
 bundle install
@@ -41,14 +41,14 @@ bundle install
 npm install
 ```
 
-### 3. Configure Environment Variables
+3. Configure Environment Variables
 
 Create `.env` file in project root:
 ```bash
 touch .env
 ```
 
-Add your Google OAuth credentials:
+4. Add your Google OAuth credentials:
 ```
 GOOGLE_CLIENT_ID=your_client_id_from_google_console
 GOOGLE_CLIENT_SECRET=your_client_secret_from_google_console
@@ -59,25 +59,25 @@ GOOGLE_CLIENT_SECRET=your_client_secret_from_google_console
 - Add `.env` to `.gitignore` (already done)
 - Never commit credentials to Git
 
-### 4. Google OAuth Setup
+5. Google OAuth Setup
 
-1. Go to [Google Cloud Console](https://console.cloud.google.com/)
-2. Create a new project: "Proximity Chat App"
-3. Navigate to **APIs & Services** → **Credentials**
-4. Click **Create Credentials** → **OAuth 2.0 Client ID**
-5. Configure OAuth consent screen:
-   - User Type: External
+* Go to [Google Cloud Console](https://console.cloud.google.com/)
+* Create a new project: "Proximity Chat App"
+* Navigate to **APIs & Services** → **Credentials**
+* Click **Create Credentials** → **OAuth 2.0 Client ID**
+* Configure OAuth consent screen:
+* User Type: External
    - App name: "Proximity Chat"
    - User support email: your email
    - Authorized domains: `localhost` (for dev)
-6. Create OAuth Client ID:
-   - Application type: Web application
-   - Authorized redirect URIs:
+* Create OAuth Client ID:
+    - Application type: Web application
+    - Authorized redirect URIs:
      - `http://localhost:3000/auth/google_oauth2/callback` (development)
      - `https://your-app-name.herokuapp.com/auth/google_oauth2/callback` (production)
-7. Copy **Client ID** and **Client Secret** to `.env` file
+* Copy **Client ID** and **Client Secret** to `.env` file
 
-### 5. Setup Database
+6. Setup Database
 ```bash
 # Create database
 rails db:create
@@ -89,7 +89,7 @@ rails db:migrate
 rails db:seed
 ```
 
-### 6. Run Tests
+7. Run Tests
 ```bash
 # Run RSpec unit tests
 bundle exec rspec
@@ -103,7 +103,7 @@ open coverage/index.html
 
 All tests should pass with >90% coverage.
 
-### 7. Start Development Server
+8. Start Development Server
 ```bash
 rails server
 ```
@@ -114,7 +114,7 @@ Visit `http://localhost:3000` and test Google OAuth login.
 
 ## Part 2: Heroku Deployment
 
-### 1. Install Heroku CLI
+1. Install Heroku CLI
 ```bash
 # macOS
 brew tap heroku/brew && brew install heroku
@@ -127,14 +127,14 @@ Verify installation:
 heroku --version
 ```
 
-### 2. Login to Heroku
+2. Login to Heroku
 ```bash
 heroku login
 ```
 
 This opens browser for authentication.
 
-### 3. Create Heroku App
+3. Create Heroku App
 ```bash
 # Create app (replace with your desired name)
 heroku create tamu-proximity-chat
@@ -145,14 +145,14 @@ heroku create
 
 **Note:** App will be available at `https://tamu-proximity-chat.herokuapp.com`
 
-### 4. Add PostgreSQL Database
+4. Add PostgreSQL Database
 ```bash
 heroku addons:create heroku-postgresql:mini
 ```
 
 This provisions a PostgreSQL database (free tier: mini).
 
-### 5. Configure Environment Variables on Heroku
+5. Configure Environment Variables on Heroku
 ```bash
 heroku config:set GOOGLE_CLIENT_ID=your_client_id_here
 heroku config:set GOOGLE_CLIENT_SECRET=your_client_secret_here
@@ -164,7 +164,7 @@ heroku config:set RAILS_MASTER_KEY=$(cat config/master.key)
 2. Add production callback URL: `https://your-app-name.herokuapp.com/auth/google_oauth2/callback`
 3. Save
 
-### 6. Deploy to Heroku
+6. Deploy to Heroku
 ```bash
 # Make sure you're on main branch
 git checkout main
@@ -179,12 +179,12 @@ Heroku will:
 - Compile assets
 - Deploy application
 
-### 7. Run Database Migrations
+7. Run Database Migrations
 ```bash
 heroku run rails db:migrate
 ```
 
-### 8. Verify Deployment
+8. Verify Deployment
 ```bash
 # Open app in browser
 heroku open
@@ -305,12 +305,12 @@ heroku run rails db:migrate
 
 ## Performance Optimization (Production)
 
-### 1. Enable Caching
+1. Enable Caching
 ```bash
 heroku run rails cache:enable
 ```
 
-### 2. Scale Dynos (if needed)
+2. Scale Dynos (if needed)
 ```bash
 # Check current dynos
 heroku ps
@@ -319,7 +319,7 @@ heroku ps
 heroku ps:scale web=2
 ```
 
-### 3. Add Redis for Caching (Optional)
+3. Add Redis for Caching (Optional)
 ```bash
 heroku addons:create heroku-redis:mini
 ```
