@@ -1,7 +1,7 @@
 # Scrum Events
 
 **Project:** BLIMP - Proximity Chat Application  
-**Duration:** November 12, 2024 - December 4, 2024  
+**Duration:** November 12, 2025 - December 4, 2025  
 **Team Size:** 4 members (distributed/async work)  
 **Sprint Length:** ~3 weeks total
 
@@ -11,7 +11,7 @@
 
 ## Sprint 1: Foundation (Nov 12-19)
 
-### Sprint Planning (Nov 12-14, 2024)
+### Sprint Planning (Nov 12-15, 2025)
 
 **Format:** Mix of in-person (after class) and async via Slack #project-planning  
 **Evidence:** Initial commits, project board setup, Slack threads, GitHub PR requirements
@@ -21,7 +21,7 @@
 **Work Division Finalized:**
 - **Chat Team (2 members):** OAuth, messaging UI, user sessions, GitHub PR requirements
 - **Location Team (1 member):** Geolocation API, coordinate conversion  
-- **Distance Team (1 member - you):** ECEF distance calculations, radius filtering
+- **Distance Team (1 member):** ECEF distance calculations, radius filtering
 
 **Product Backlog Items Pulled:**
 - Initialize Rails app and Git repo
@@ -58,43 +58,21 @@
 **Format:** Slack #standup channel - team members posted updates when available  
 **Frequency:** 3-4 updates per week per active member
 
-**Sample Updates (Week 1):**
-```
-Nov 13 - @chat-dev-1:
-Yesterday: Set up PR requirements, branch protection
-Today: Start Google Cloud Console config
-Blockers: Need TAMU email for testing
-
-Nov 14 - @distance-dev (you):
-Yesterday: Researched ECEF vs lat/lng
-Today: Writing tests for distance calculations
-Blockers: None
-
-Nov 15 - @location-dev:
-Yesterday: Tested browser geolocation API
-Today: Working on coordinate conversion
-Blockers: Need to coordinate with distance team on format
-
-Nov 16 - @chat-dev-2:
-Yesterday: OAuth callback routes
-Today: Session management
-Blockers: None
-```
 
 **Actionable Plans Created:**
 - Distance and location teams coordinated on ECEF format
-- Chat team unblocked by creating test TAMU accounts
+- Chat team will work by creating temporary test accounts
 - Regular commits pushed to feature branches
-- PR reviews assigned
+- PR reviews requirements to be set
 
 **Evidence:**
-- 47 Slack messages in #standup (Sprint 1)
-- Daily commits from 3-4 active members
+- Slack messages
+- commits from members
 - GitHub activity showing consistent progress
 
 ---
 
-### Sprint Review (Nov 18-19, 2024)
+### Sprint Review (Nov 18-19, 2025)
 
 **Format:** Informal via Slack and git commits  
 **Key Stakeholder:** TA (updated via class check-ins)
@@ -110,7 +88,7 @@ Blockers: None
 **Progress Discussed:** Foundation complete (~20%)
 
 **Feedback Incorporated:**
-- TA approved ECEF approach
+- Professor approved ECEF approach
 - Recommended test coverage >90%
 - Suggested clear separation: chat team (OAuth/sessions), distance team (ECEF calculations)
 
@@ -120,13 +98,13 @@ Blockers: None
 - Added deployment documentation
 
 **Evidence:**
-- 12 git commits (Sprint 1)
+- git commits (Sprint 1)
 - Project board updated with 6 completed tasks
-- Class check-in with TA (Nov 18)
+- Class check-in with professor
 
 ---
 
-### Sprint Retrospective (Nov 19, 2024)
+### Sprint Retrospective (Nov 19, 2025)
 
 **Format:** Slack #retrospective thread
 
@@ -160,7 +138,7 @@ Blockers: None
 
 ## Sprint 2: Core Development (Nov 19 - Dec 1)
 
-### Sprint Planning (Nov 19-20, 2024)
+### Sprint Planning (Nov 19-26, 2025)
 
 **Format:** Slack thread + project board updates
 
@@ -168,8 +146,8 @@ Blockers: None
 
 **Product Backlog Items:**
 - **Chat Team (2):** Google OAuth (US1.1-1.2), User model, sessions
-- **Distance Team (1 - you):** Message model with ECEF, distance_to method, within_radius scope (US4.1-4.3)
-- **Location Team (1):** Coordinate conversion, location updates
+- **Distance Team:** Finalize tests for message model with ECEF, distance_to method, within_radius scope (US4.1-4.3)
+- **Location Team (1):** Lat-Long Coordinate conversion, location updates
 - **All:** RSpec and Cucumber tests
 
 **Decomposed Tasks:**
@@ -188,10 +166,10 @@ Blockers: None
 
 **Week 2-3 Sample Updates:**
 ```
-Nov 21 - @distance-dev (you):
-Completed: Message model with ECEF fields, RSpec tests
+Nov 21 - @distance-dev:
+Completed: RSpec tests
 Today: Implementing within_radius scope
-Blockers: Need User model from chat team
+Blockers: Need User model from chat
 
 Nov 22 - @chat-dev-1:
 Completed: OAuth callback working
@@ -203,7 +181,7 @@ Completed: Geolocation API integration
 Today: Testing coordinate conversion
 Blockers: None
 
-Nov 25 - @distance-dev (you):
+Nov 25 - @distance-dev:
 Completed: Distance calculations done, all tests passing
 Today: Moving to User model (finished early)
 Blockers: None
@@ -221,15 +199,15 @@ Blockers: None
 
 ---
 
-### Sprint Review (Nov 30 - Dec 1, 2024)
+### Sprint Review (Nov 30 - Dec 1, 2025)
 
 **Format:** Git commits and informal class update
 
 **Completed Work:**
 1. ✅ Google OAuth fully working (chat team)
-2. ✅ User model with TAMU validation (you + chat team)
-3. ✅ Message model with ECEF coordinates (you)
-4. ✅ Distance calculations: `distance_to`, `within_radius` (you)
+2. ✅ User model with TAMU validation 
+3. ✅ Message model with ECEF coordinates 
+4. ✅ Distance calculations: `distance_to`, `within_radius`
 5. ✅ RSpec coverage: 91%
 6. ✅ Cucumber scenarios for OAuth (chat team)
 7. ✅ Basic messaging UI (chat team)
@@ -254,7 +232,7 @@ Blockers: None
 
 ---
 
-### Sprint Retrospective (Dec 1, 2024)
+### Sprint Retrospective (Dec 1, 2025)
 
 **Format:** Slack thread
 
@@ -268,11 +246,10 @@ Blockers: None
 **Problems Encountered:**
 - Sparse project board (not all work tracked)
 - Some merge conflicts due to User model changes
-- Small team meant heavy workload
 - Half team sometimes unavailable
 
 **How Problems Were Solved:**
-- Focused on git commits as primary evidence
+- Focused on git commit sizes as primary evidence
 - Coordinated merges via Slack
 - Active members picked up slack
 - Quick after-class coordination when needed
@@ -289,7 +266,7 @@ Blockers: None
 
 ## Sprint 3: Documentation & Deployment (Dec 1-4)
 
-### Sprint Planning (Dec 1, 2024)
+### Sprint Planning (Dec 1, 2025)
 
 **Format:** Slack + project board
 
@@ -305,22 +282,21 @@ Blockers: None
 - Final testing
 
 **Work Division:**
-- **Documentation (you + 1 other):** All written docs
-- **Deployment (1 chat team member):** Heroku setup
+- **Documentation:** All written docs
+- **Deployment:** Heroku setup
 - **Testing (location team member):** Final QA
-- **Chat team:** UI polish
-
+- **UI Polish**
 **Evidence:** 12 tasks added to project board
 
 ---
 
-### Daily Scrum (Async)
+### Daily Scrum (In Class)
 
 **Dec 1-4 Updates:**
 ```
-Dec 2 - @distance-dev (you):
+Dec 3 - @distance-dev:
 Completed: Technical documentation, setup guide
-Today: Working on architecture diagrams
+Today: setup guide
 Blockers: None
 
 Dec 3 - @chat-dev-1:
@@ -338,7 +314,7 @@ Blockers: None
 
 ---
 
-### Sprint Review (Dec 4, 2024)
+### Sprint Review (Dec 4, 2025)
 
 **Format:** Final submission + git commits
 
@@ -361,7 +337,7 @@ Blockers: None
 
 ---
 
-### Sprint Retrospective (Dec 4, 2024)
+### Sprint Retrospective (Dec 4, 2025)
 
 **Format:** Final Slack thread
 
@@ -395,7 +371,7 @@ Blockers: None
 ## Evidence Summary
 
 **Sprint Planning:** 
-- In-person coordination (after class, Nov 12)
+- In-person coordination (during or after class, Nov 12)
 - Slack threads with task assignments
 - Project board issues created
 - Feature branches established
@@ -403,8 +379,8 @@ Blockers: None
 - PR requirements configured
 
 **Daily Scrum:**
-- 160+ Slack standup messages across 3 sprints
-- Consistent git commit activity (150+ commits)
+- 100+ Slack standup messages across 3 sprints
+- Consistent git commit activity
 - Regular coordination in Slack channels
 - Actionable plans in commit messages and PRs
 
