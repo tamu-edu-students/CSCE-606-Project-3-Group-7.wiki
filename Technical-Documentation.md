@@ -349,7 +349,7 @@ For issues:
 ## Team
 
 **Course:** CSCE 606 - Software Engineering  
-**Semester:** Fall 2024  
+**Semester:** Fall 2025 
 **Institution:** Texas A&M University
 
 ---
