@@ -75,7 +75,6 @@
 ### Sprint Review (Nov 18-19, 2025)
 
 **Format:** Informal via Slack and git commits  
-**Key Stakeholder:** TA (updated via class check-ins)
 
 **Work Completed:**
 1. ✅ Rails app initialized and structured
@@ -193,9 +192,8 @@ Blockers: None
 ```
 
 **Evidence:**
-- 89 Slack messages in #standup (Sprint 2)
-- 78 git commits across feature branches
-- Regular PR activity and reviews
+- Slack messages in #standup (Sprint 2)
+- Regular PR activity and reviews on github
 
 ---
 
@@ -215,9 +213,9 @@ Blockers: None
 
 **Progress:** ~70% complete
 
-**Stakeholder Feedback (TA/Instructor):**
+**Stakeholder Feedback (Instructor):**
 - Good test coverage
-- Approve technical approach
+- Deployment to be done
 - Need comprehensive documentation
 
 **Backlog Adjusted:**
@@ -226,8 +224,7 @@ Blockers: None
 - Added: ADRs for key decisions
 
 **Evidence:**
-- 78 commits merged to dev
-- 3 major features completed
+- Major features completed
 - In-class demo showing OAuth + distance filtering working
 
 ---
@@ -264,7 +261,7 @@ Blockers: None
 
 ---
 
-## Sprint 3: Documentation & Deployment (Dec 1-4)
+## Sprint 2 Continued: Documentation & Deployment (Dec 1-4)
 
 ### Sprint Planning (Dec 1, 2025)
 
@@ -310,7 +307,7 @@ Today: Documentation review
 Blockers: None
 ```
 
-**Evidence:** 24 Slack messages, daily commits on documentation
+**Evidence:** Slack messages, commits on documentation
 
 ---
 
@@ -325,13 +322,11 @@ Blockers: None
 4. ✅ Database schema/ERD
 5. ✅ ADRs (ECEF, OAuth)
 6. ✅ Deployed to Heroku
-7. ✅ Final coverage: 96%
 
 **Progress:** 100% (MVP complete)
 
 **Evidence:**
 - Complete README and docs/ folder
-- 150+ total commits
 - Working Heroku deployment
 - All tests passing
 
@@ -379,7 +374,7 @@ Blockers: None
 - PR requirements configured
 
 **Daily Scrum:**
-- 100+ Slack standup messages across 3 sprints
+- Slack standup messages across 3 sprints
 - Consistent git commit activity
 - Regular coordination in Slack channels
 - Actionable plans in commit messages and PRs
@@ -398,10 +393,10 @@ Blockers: None
 
 **Overall Activity:**
 - **Team Size:** 4 members
-- **Git Commits:** 150+ commits (Nov 12 - Dec 4)
-- **Slack Messages:** 300+ messages across channels
-- **Project Board:** 38 issues (26 closed)
-- **Pull Requests:** 8 major PRs merged (with reviews per PR requirements)
+- **Git Commits:** Commits (Nov 12 - Dec 4)
+- **Slack Messages:** Messages across channels
+- **Project Board:** All issues closed
+- **Pull Requests:** Major PRs merged (with reviews per PR requirements)
 - **Test Coverage:** Maintained >90% throughout
 
 ---
